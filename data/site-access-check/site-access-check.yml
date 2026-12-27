@@ -1,0 +1,11 @@
+name: "Site Access Check"
+description: "Hosted WCAG 2.2 accessibility scanner built on axe-core, with a remote MCP server for AI agents."
+source_url: "https://siteaccesscheck.com/en"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/siteaccesscheck.com.ico"
+markdown: "## Details\n\n- Platforms: Web, MCP (Streamable HTTP)\n- Runs axe-core against a URL in a real headless browser and counts WCAG 2.2 violations by severity (critical, serious, moderate, minor)\n- Remote MCP server at <https://siteaccesscheck.com/mcp> with `scan_accessibility` and `get_scan_result` tools, 10 free scans per day per IP\n- Automated checks cover only part of the WCAG 2.2 criteria; the report is not a legal compliance guarantee\n\n## Pricing\n\nFreemium. The scan is free without an account. A full report with failing elements and fixes is 49 EUR one-time; weekly monitoring with a dated history is 19 EUR per month per site.\n\n## Links\n\n- Website: <https://siteaccesscheck.com/en>\n- llms.txt: <https://siteaccesscheck.com/llms.txt>\n"
+updated_at: "2026-12-27 22:05"
