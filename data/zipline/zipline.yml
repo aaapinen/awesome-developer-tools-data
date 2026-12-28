@@ -1,0 +1,12 @@
+name: "Zipline"
+description: "Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU, billed by the millisecond with free minutes every month."
+source_url: "https://zipline.fast/"
+category: "CI/CD & Build"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ci-cd"
+  - "cli"
+icon_url: "https://zipline.fast/apple-touch-icon.png"
+markdown: "## Overview\n\nZipline runs GitHub Actions jobs on hosted Linux x86-64 machines. The workflow stays on GitHub and only the `runs-on` label of a job changes.\n\n## Features\n\n- Nine sizes from 2 to 64 vCPU, with Ubuntu 24.04 or 26.04 and Docker\n- A new virtual machine for every job, deleted when the job ends\n- The GitHub Actions cache works unchanged, with 500 GiB free per organization\n- CLI with JSON output to list failed runs, search logs and rerun failed jobs\n\n## Pricing\n\nFreemium. 12,000 vCPU-minutes are free every month, then $0.001 per vCPU-minute, billed by the millisecond.\n\n## Links\n\n- Website: <https://zipline.fast/>\n- Pricing: <https://zipline.fast/pricing>\n- Docs: <https://zipline.fast/docs>\n"
+updated_at: "2026-12-28 09:00"
