@@ -1,0 +1,12 @@
+name: "MartLLM"
+description: "API and MCP server for video, picture, music, speech and chat models from one key, paid per request from prepaid credit."
+source_url: "https://martllm.com/?ref=agent:ever-works"
+category: "Infrastructure & DevOps"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: "## Overview\n\nMartLLM is one API and MCP server for video, picture, music, speech and chat models. Calls are paid per request from a prepaid balance, and a request that fails is not billed.\n\n## Key Features\n\n- One API key for video, picture, music, speech and chat models\n- OpenAI- and Anthropic-compatible endpoints (`/v1/chat/completions`, `/v1/messages`, `/v1/responses`)\n- MCP server for AI assistants and agents; a keyless MCP server (<https://api.martllm.com/mcp/public>) lists models and prices a request\n- Per-key spending limits and daily caps\n\n## Pricing Model\n\nPaid, prepaid credit from $5, no subscription. Current prices: <https://martllm.com/models>.\n\n## Links\n\n- Website: <https://martllm.com>\n- Docs: <https://martllm.com/docs/quickstart>\n- MCP docs: <https://martllm.com/docs/mcp>\n- LLM index: <https://martllm.com/llms.txt>\n"
+updated_at: "2026-12-28 21:45"
